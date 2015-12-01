@@ -1,0 +1,1 @@
+The SiliconData class is designed to store data from silicon detectors used in K600 coincidence experiments.
