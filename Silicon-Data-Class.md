@@ -6,6 +6,8 @@ To enable SiliconData, you must first make sure that SiliconData is enabled in f
      #define _MMM
      #define _W1
 
+and ensure that these lines are uncommented or commented out as required.
+
 The first of these directives, _SILICONDATA, enables the SiliconData class, _MMM and _W1 enable the MMM and W1 silicon detector sorting algorithms respectively.
 
 Having set these values, the other main change to make is to set the channel mapping for the silicon detectors in the config (.cfg) file. This is quite straightforward and the methodology for this is set out inside the config.cfg file.
