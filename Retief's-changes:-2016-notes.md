@@ -13,3 +13,19 @@ The idea is to have nothing in the ODB that is experiment dependent. That way we
 one ODB file and no longer suffer from the pesky commands such as this one whenever you forget to add or
 delete a parameter from the odb:
 [Analyzer,ERROR] [odb.c:9054:db_open_record,ERROR] struct size mismatch for "/Analyzer/Parameters/main" (expected size: 56, size in ODB: 192)
+
+
+# Stuff still to change
+I see in the routine CalcThetaScat in FocalPlane.C that the parameters to get from ThFP to ThSCAT
+are hardcoded:
+  double *ThetaSCATPars = new double[6];
+  ThetaSCATPars[0] = -1.05242;  
+  ThetaSCATPars[1] =  0.00022768; 
+  ThetaSCATPars[2] =  0;   
+  ThetaSCATPars[3] =  35.0792;   
+  ThetaSCATPars[4] = -0.0119133; 
+  ThetaSCATPars[5] =  0;  
+
+This is not ideal and these parameters should make their way to the config file.
+
+
